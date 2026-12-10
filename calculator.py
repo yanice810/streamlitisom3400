@@ -10,7 +10,7 @@ operations= st.selectbox("PLease Choose Method", ["Add", "Subtract", "Multiply",
 if st.button("Submit"):
   if operations == "Add":
     results = num1 + num2
-  elif operations == "Subract":
+  elif operations == "Subtract":
     results == num1-num2
   elif operations == "Multiply":
     results == num1*num2
