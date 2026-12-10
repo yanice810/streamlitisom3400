@@ -8,13 +8,13 @@ num2=st.number_input("Please type number 2", value=0.0)
 operations= st.selectbox("PLease Choose Method", ["Add", "Subtract", "Multiply", "Divide"])
 
 if st.button("Submit"):
-  if operations == "Add":
+  elif operations == "Add":
     results = num1 + num2
-  if operations == "Subract":
+  elif operations == "Subract":
     results == num1-num2
-  if operations == "Multiply":
+  elif operations == "Multiply":
     results == num1*num2
-  if operations == "Divide":
+  elif operations == "Divide":
     results == num1/ num2 if num2 != 0 else st.write("Error")
 
   st.success(f"Results: {results}")
