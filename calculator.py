@@ -11,10 +11,12 @@ if st.button("Submit"):
   if operations == "Add":
     results = num1 + num2
   elif operations == "Subtract":
-    results == num1-num2
+    results = num1-num2
   elif operations == "Multiply":
-    results == num1*num2
+    results = num1*num2
   elif operations == "Divide":
-    results == num1/ num2 if num2 != 0 else st.write("Error")
+    results == num1/ num2
+    if num2 != 0 else:
+      st.write("Error")
 
   st.success(f"Results: {results}")
