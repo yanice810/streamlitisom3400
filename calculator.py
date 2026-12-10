@@ -15,8 +15,6 @@ if st.button("Submit"):
   elif operations == "Multiply":
     results = num1*num2
   elif operations == "Divide":
-    results == num1/ num2
-    if num2 != 0 else:
-      st.write("Error")
+    results == num1/ num2 if num2 != 0 else "Error"
 
   st.success(f"Results: {results}")
