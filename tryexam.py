@@ -6,7 +6,7 @@ salary=st.number_input("Enter Monthly Sales Target (in USD):", min_value=0, max_
 region=st.selectbox("Select Region:", ["North", "South", "East", "West"])
 
 if st.button("Submit"):
-    st.write(f"Your monthly sales target is {sales_target} and your region is {region}")
+    st.write(f"Your monthly sales target is {salary} and your region is {region}")
     st.success("Dashboard updated successfully!")
 
     if salary > 100000:
