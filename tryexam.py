@@ -9,5 +9,5 @@ if st.button("Submit"):
     st.write(f"Your monthly sales target is {sales_target} and your region is {region}")
     st.success("Dashboard updated successfully!")
 
-    if sales_target > 100000:
+    if salary > 100000:
         st.write("Great! You have set an ambitious target!")
